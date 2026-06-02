@@ -26,6 +26,15 @@ Notas:
 
 ## Instalación y ejecución
 
+Cree y active un entorno virtual:
+```bash
+python -m venv venv
+# En Windows:
+venv\Scripts\activate
+# En Unix o MacOS:
+source venv/bin/activate
+```
+
 Backend (Django):
 - Ubicación: `backend/`
 - Instalar dependencias: `pip install -r backend/requirements.txt`
